@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Select an imagined performance, package and seats. See ticket prices and demo booking totals.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#100e13">
+  <title>Tickets and seat selection | The Rocky Horror Show — Fictional concept</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/tickets.js" defer></script>
+</head>
+<body data-page="tickets">
+  <div id="site-header"></div>
+  <main id="main">
+
+    <section class="page-hero"><div class="container"><p class="eyebrow">27–31 October 2027 · Fictional run</p><h1>Find your <span class="red">seat.</span></h1><p>Choose the date, upgrade package and seats you want. Prices and availability are illustrative, and you won’t be paying for or reserving a real event.</p></div></section>
+    <section class="container tight"><div class="ticket-bands"><div class="band"><span class="band-dot" style="--band:#f0c580"></span><div><strong>Premium stalls</strong><p>£59.50 per seat</p></div></div><div class="band"><span class="band-dot" style="--band:#c68de9"></span><div><strong>Standard stalls</strong><p>£42.50 per seat</p></div></div><div class="band"><span class="band-dot" style="--band:#6fcee0"></span><div><strong>Dress circle</strong><p>£29.50 per seat</p></div></div></div>
+      <div class="booking-layout"><div class="booking-main">
+      <section class="booking-step"><div class="step-head"><span class="step-num">1</span><div><h2>Choose a performance</h2><p>All show dates and times are fictional.</p></div></div><div class="performance-grid" id="performance-options" aria-label="Select performance"></div></section>
+      <section class="booking-step"><div class="step-head"><span class="step-num">2</span><div><h2>Choose your package</h2><p>Optional upgrades are added per selected ticket.</p></div></div><div class="package-options" id="package-options" aria-label="Select package"></div></section>
+      <section class="booking-step"><div class="step-head"><span class="step-num">3</span><div><h2>Select seats</h2><p>Choose up to 8 seats on this illustrative seating plan. Click a selected seat again to remove it.</p></div></div><div class="seat-map" id="seat-map" aria-label="Illustrative seating chart"></div><div class="seat-legend"><span class="legend-item"><i style="--legend:#f0c580"></i> £59.50 Premium</span><span class="legend-item"><i style="--legend:#c68de9"></i> £42.50 Stalls</span><span class="legend-item"><i style="--legend:#6fcee0"></i> £29.50 Circle</span><span class="legend-item"><i style="--legend:#ee3157"></i> Selected</span><span class="legend-item"><i style="--legend:#342c37"></i> Unavailable</span></div><p class="seat-status" id="seat-status" role="status" aria-live="polite"></p><button type="button" class="btn btn-outline" id="clear-seats" style="min-height:39px;font-size:.78rem">Clear selection</button><p class="small" style="margin-top:16px">This is a sample chart; seat colours and availability are simulated. For information about access at an actual venue, check with its box office.</p></section>
+      </div><aside id="summary" class="summary" aria-label="Booking summary"></aside></div>
+    </section>
+    <section class="section container"><div class="section-head"><div><h2>Booking questions.</h2></div></div><div class="faq"><details><summary>Can I buy real tickets here?</summary><p>No. This is a website demonstration. The seat selector and checkout simulate a real venue journey, but no real event or reservation exists.</p></details><details><summary>How much do the optional packages cost?</summary><p>Admission only has no extra charge. Party adds £12 and After Dark adds £28 per selected person, on top of the seating price. All are examples.</p></details><details><summary>Can I change my seats?</summary><p>Yes. Tap a selected seat to remove it, use Clear selection, or choose a different performance. New performance selections reset the chart.</p></details><details><summary>Do I need a real email or payment details?</summary><p>No. Checkout uses a fictional sample customer and doesn't request or store payment information.</p></details></div></section>
+
+  </main>
+  <div id="site-footer"></div>
+  <noscript><div class="container notice">This interactive concept uses JavaScript to display navigation, cast information and ticket selection.</div></noscript>
+</body>
+</html>

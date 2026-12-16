@@ -1,0 +1,12 @@
+document.addEventListener("DOMContentLoaded",()=>{
+ const target=document.getElementById("checkout-content");
+ const state=booking.load();
+ if(!state.seats.length){target.innerHTML='<div class="empty"><h2>No seats selected</h2><p>Choose a performance and seats before you continue.</p><a class="btn" href="tickets.html">Choose tickets</a></div>';return;}
+ target.innerHTML=`<div class="checkout-grid"><form id="demo-booking" class="form-panel"><h2>Booking details</h2><p class="notice">This is a fictional performance. The booking uses a fixed demo guest and payment method. No personal information or payment is collected.</p><div class="field-row"><label class="field">First name<input readonly value="Alex"></label><label class="field">Last name<input readonly value="Example"></label></div><label class="field">Email<input readonly type="email" value="guest@example.invalid"></label><label class="field">Ticket delivery<select><option>Demo e-ticket (on-screen only)</option><option>Demo box office collection</option></select></label><label class="checkbox-line"><input type="checkbox" required><span>I understand that this booking is simulated and no real event, reservation or transaction will take place.</span></label><button class="btn btn-wide" type="submit">Confirm demo booking</button><a class="text-link" style="display:inline-block;margin-top:20px" href="tickets.html">Back to ticket selection</a></form><aside class="summary">${booking.summary(state)}</aside></div>`;
+ document.getElementById("demo-booking").addEventListener("submit",e=>{
+  e.preventDefault();const p=getPerformance(state.performance),t=booking.total(state),ref="RH-DEMO-"+Date.now().toString(36).slice(-6).toUpperCase();
+  booking.clear();
+  target.innerHTML=`<section class="confirm" tabindex="-1"><p class="eyebrow">Demo booking confirmed</p><h2>You're in the show.</h2><p>Enjoy exploring this theatre website concept. No payment was taken and no actual tickets have been issued.</p><div class="ticket-ref">Demo reference<strong>${ref}</strong><p>${p.full} · ${p.time}<br>Seats: ${state.seats.join(", ")}<br>Total: ${booking.money(t.total)}</p></div><div class="button-row" style="justify-content:center"><a class="btn" href="index.html">Return home</a><a class="btn btn-outline" href="audience.html">Audience guide</a></div></section>`;
+  target.querySelector(".confirm").focus();window.scrollTo({top:0,behavior:"smooth"});
+ });
+});
